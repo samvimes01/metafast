@@ -1,0 +1,5 @@
+{
+  "mode": "app",
+  "appStaticDir": "public",
+  "order": ["metacom", "metautil"]
+}

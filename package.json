@@ -1,0 +1,21 @@
+{
+  "name": "metafast",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "metarhia-build",
+    "start": "node server"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fastify/static": "^9.0.0",
+    "fastify": "^5.7.1",
+    "metacom": "file:.yalc/metacom",
+    "metarhia-build": "file:.yalc/metarhia-build",
+    "metautil": "file:.yalc/metautil"
+  }
+}
